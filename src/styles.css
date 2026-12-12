@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,20;1,9..144,400..600,20&family=IBM+Plex+Mono:wght@500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --color-paper: #f6f5ed;
+  --color-panel: #fffef8;
+  --color-ink: #152f27;
+  --color-muted: #485e54;
+  --color-line: #d5dcd0;
+  --color-moss: #dcec98;
+  --color-tint: #e8eddf;
+}
+
+@layer base {
+  html { color-scheme: light; }
+  body { @apply min-w-0 bg-paper font-sans text-ink antialiased; }
+  :focus-visible { outline: 2px solid #39785a; outline-offset: 4px; }
+  button:not(:disabled), select { cursor: pointer; }
+  ::selection { background: #dcec98; color: #152f27; }
+}
