@@ -1,0 +1,10 @@
+{
+  "description": "Explore local waters, check observed conditions, record your catches, and help protect the places you fish with BaitLogic Outdoors.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
